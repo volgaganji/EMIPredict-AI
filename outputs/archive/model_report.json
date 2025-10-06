@@ -1,0 +1,52 @@
+{
+  "selected_classifier": "gradboost_clf",
+  "selected_classifier_metrics": {
+    "accuracy": 0.8180706521739131,
+    "precision": 0.5500625782227785,
+    "recall": 0.05903687285915777,
+    "f1": 0.10662946563959483
+  },
+  "all_classifiers": {
+    "logistic": {
+      "accuracy": 0.8105360671936759,
+      "precision": 0.1917808219178082,
+      "recall": 0.009402914903620122,
+      "f1": 0.017926883923426597
+    },
+    "random_forest": {
+      "accuracy": 0.814451581027668,
+      "precision": 0.47032574743418115,
+      "recall": 0.07079051648868293,
+      "f1": 0.12305896088733216
+    },
+    "gradboost_clf": {
+      "accuracy": 0.8180706521739131,
+      "precision": 0.5500625782227785,
+      "recall": 0.05903687285915777,
+      "f1": 0.10662946563959483
+    }
+  },
+  "selected_regressor": "gradboost_reg",
+  "selected_regressor_metrics": {
+    "rmse": 6260.965382009044,
+    "r2": 0.33600860207951
+  },
+  "all_regressors": {
+    "linear": {
+      "rmse": 7130.00996950297,
+      "r2": 0.1388870464656129
+    },
+    "random_forest_reg": {
+      "rmse": 6363.738662921216,
+      "r2": 0.31403095095379163
+    },
+    "gradboost_reg": {
+      "rmse": 6260.965382009044,
+      "r2": 0.33600860207951
+    }
+  },
+  "features": [
+    "age",
+    "monthly_salary"
+  ]
+}

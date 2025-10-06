@@ -1,0 +1,16 @@
+{
+  "best_params": {
+    "clf__n_estimators": 100,
+    "clf__min_samples_split": 5,
+    "clf__min_samples_leaf": 1,
+    "clf__max_features": "log2",
+    "clf__max_depth": 10
+  },
+  "best_cv_f1": 0.16195445913679266,
+  "test_metrics": {
+    "accuracy": 0.4983,
+    "precision": 0.45773524720893144,
+    "recall": 0.05781627719580983,
+    "f1": 0.1026649973171168
+  }
+}

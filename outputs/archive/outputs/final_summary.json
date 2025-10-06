@@ -1,0 +1,10 @@
+{
+    "project": "EMIPredict AI",
+    "timestamp": "2025-10-01 10:45:18",
+    "predictions_file": "C:\\Users\\New\\Desktop\\projects\\notebooks\\outputs\\predictions.csv",
+    "predictions_shape": [
+        10,
+        4
+    ],
+    "notes": "Dummy predictions used since model pipeline was not fully executed."
+}
